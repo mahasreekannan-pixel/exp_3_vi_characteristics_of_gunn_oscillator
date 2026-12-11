@@ -76,12 +76,12 @@ Although a Gunn oscillator can be amplitude-modulated with the bias voltage, a s
 > **Note:** After tuning the Gunn source, follow the same procedure for VSWR and impedance measurement as for the depth of modulation of the PIN modulator.
 
 ## Observation
+<img width="379" height="299" alt="image" src="https://github.com/user-attachments/assets/e528fac5-ad4f-478c-84a0-420ff4bc0b6f" />
 
-*(Include your own table relevant to the experiment.)*
 
-## Calculation
+## Graph
+<img width="1208" height="1600" alt="image" src="https://github.com/user-attachments/assets/03811a9a-ca94-412a-ae98-14414feef920" />
 
-*(Include your own calculation relevant to the experiment.)*
 
 ## Precautions
 
@@ -90,5 +90,4 @@ Although a Gunn oscillator can be amplitude-modulated with the bias voltage, a s
 * Take the observations carefully.
 
 ## Conclusion
-
-*(Write your own.)*
+The experiment confirmed Gunn diode operation through its negative resistance region and showed that proper biasing enables stable microwave frequency and power generation.
